@@ -1,22 +1,22 @@
 {
   "username": "greenjacketcoder",
-  "generated_at": "2026-12-24T13:56:05Z",
+  "generated_at": "2026-12-25T13:50:58Z",
   "range": {
     "start": "2025-12-21",
+    "end": "2026-12-25"
+  },
+  "total_contributions": 2850,
+  "active_days": 191,
+  "avg_per_active_day": 14.9,
+  "current_streak": {
+    "length": 169,
+    "start": "2026-07-09",
     "end": "2026-12-24"
   },
-  "total_contributions": 2818,
-  "active_days": 190,
-  "avg_per_active_day": 14.8,
-  "current_streak": {
-    "length": 168,
-    "start": "2026-07-09",
-    "end": "2026-12-23"
-  },
   "longest_streak": {
-    "length": 168,
+    "length": 169,
     "start": "2026-07-09",
-    "end": "2026-12-23"
+    "end": "2026-12-24"
   },
   "best_day": {
     "date": "2026-12-18",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 1009
+      "total": 1041
     }
   ],
   "days": [
@@ -1547,10 +1547,14 @@
     },
     {
       "date": "2026-12-23",
-      "count": 112
+      "count": 129
     },
     {
       "date": "2026-12-24",
+      "count": 15
+    },
+    {
+      "date": "2026-12-25",
       "count": 0
     }
   ]
